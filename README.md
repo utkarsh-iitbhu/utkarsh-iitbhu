@@ -2,16 +2,18 @@
 
 # Hi there 👋, I'm Utkarsh Kumar Sahu 
 
-I'm a 4th Year UnderGraduate student at IIT BHU (Varanasi). I am a passionate Data Scientist and Deep Learning Engineer with a strong foundation in machine learning, artificial intelligence, and advanced modelling techniques. My experience spans developing and deploying sophisticated AI solutions, optimizing complex systems, and implementing state-of-the-art models in object detection, time series analysis, and natural language processing domains. I have a deep understanding of tools and frameworks like TensorFlow, PyTorch, and Langchain, and I have worked with Docker, Kubernetes, and AWS for efficient deployment. My work also includes hands-on experience with large language models and generative adversarial networks, demonstrating my versatility and commitment to pushing the boundaries of technology.
+I'm a Founding AI Engineer at RemoteDesk, building the AI layer of [efforti.ai](https://efforti.ai). I build AI agents and the backend that runs them: multi-agent workflows with tool calling, MCP and context engineering, running in production with evaluation, guardrails, token cost control and observability. Before this I was a Senior Associate Data Scientist at Publicis Sapient, working on NL2SQL, RAG and generative AI. I graduated from IIT (BHU) Varanasi.
+
 
 🌐 [Portfolio](https://lordsahu.vercel.app/) | 📧 [Email](mailto:utkarsh.bhuiit@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/utkarshkumarsahu) | 🐙 [GitHub](https://github.com/utkarsh-iitbhu)
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working on advanced AI and ML projects
-- 🌱 I'm learning about Transformers/LLMs, MLOP's and Langchain
-- 👯 I'm looking to collaborate on Deep Learning, NLP, and Computer Vision projects
-- 💬 Ask me about Machine Learning, Data Science, and AI
+- 🔭 I'm currently building multi-agent systems, an LLM evaluation harness and a 35-tool MCP server at RemoteDesk
+- 🧠 Earlier work: NL2SQL, RAG, fine-tuning small language models, and computer vision with YOLO
+- 🌱 I'm going deeper on agent evaluation, LLMOps and context engineering
+- 👯 I'm open to collaborating on AI agents, LLM evaluation and production ML systems
+- 💬 Ask me about AI agents, MCP, NL2SQL, RAG and FastAPI backends
 - 📫 How to reach me: utkarsh.bhuiit@gmail.com
 
 ## 🛠 Skills
