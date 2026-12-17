@@ -2,7 +2,9 @@
 
 # Hi there 👋, I'm Utkarsh Kumar Sahu 
 
-I'm a Founding AI Engineer at RemoteDesk, building the AI layer of [efforti.ai](https://efforti.ai). I build AI agents and the backend that runs them: multi-agent workflows with tool calling, MCP and context engineering, running in production with evaluation, guardrails, token cost control and observability. Before this I was a Senior Associate Data Scientist at Publicis Sapient, working on NL2SQL, RAG and generative AI. I graduated from IIT (BHU) Varanasi.
+I build agentic AI systems and the backend that runs them. I design multi-agent workflows with tool calling, MCP and context engineering that give agents a live memory of the business, and I run them in production with LLMOps: evaluation, guardrails, token cost control and observability.
+
+I am grounded in system design for multi-tenant, distributed backends on Python, FastAPI, PostgreSQL, Docker and Kubernetes. Today I am a founding AI engineer at RemoteDesk, building the AI brain behind efforti.ai. Before that I was a senior associate data scientist at Publicis Sapient, working on NL2SQL, RAG and generative AI, and I have built products for clients from document intelligence to voice insights platforms.
 
 
 🌐 [Portfolio](https://lordsahu.vercel.app/) | 📧 [Email](mailto:utkarsh.bhuiit@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/utkarshkumarsahu) | 🐙 [GitHub](https://github.com/utkarsh-iitbhu)
